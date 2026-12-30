@@ -2,7 +2,7 @@
   "version": "3.0.0",
   "repository": "https://github.com/HimanshuJ16/Algo-Trading-Skills",
   "domain": "algorithmic-trading",
-  "total_skills": 501,
+  "total_skills": 502,
   "subdomains": {
     "backtesting-methodology": 31,
     "broker-integration": 36,
@@ -15,7 +15,7 @@
     "market-microstructure-latency": 24,
     "multi-asset-derivatives": 28,
     "portfolio-multi-strategy": 28,
-    "quant-research-alt-data": 20,
+    "quant-research-alt-data": 21,
     "real-time-architecture": 31,
     "regulatory-compliance-global": 38,
     "risk-management": 39,
@@ -3375,6 +3375,28 @@
       "license": "Apache-2.0",
       "path": "skills/degiro-unofficial-api-risk-assessment",
       "skill_md": "skills/degiro-unofficial-api-risk-assessment/SKILL.md"
+    },
+    {
+      "name": "delayed-daily-attention-series",
+      "description": "Use when a bot reads a daily mention or attention series that arrives late, and must not treat the newest point as today's, fill missing days with zero or compare against too little history.",
+      "domain": "algorithmic-trading",
+      "subdomain": "quant-research-alt-data",
+      "tags": [
+        "attention-data",
+        "publication-lag",
+        "staleness-gate",
+        "mention-counts",
+        "alternative-data"
+      ],
+      "brokers_frameworks": [
+        "AssetFeed chart data API",
+        "Python Standard Library"
+      ],
+      "version": "1.0.0",
+      "author": "algo-trading-skills-contributors",
+      "license": "Apache-2.0",
+      "path": "skills/delayed-daily-attention-series",
+      "skill_md": "skills/delayed-daily-attention-series/SKILL.md"
     },
     {
       "name": "demo-account-realism-gap-assessment",
