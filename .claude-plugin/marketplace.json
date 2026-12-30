@@ -6,7 +6,7 @@
     "url": "https://github.com/HimanshuJ16"
   },
   "metadata": {
-    "description": "501 agentskills.io skills for algorithmic trading, packaged as one Claude Code plugin per engineering domain.",
+    "description": "502 agentskills.io skills for algorithmic trading, packaged as one Claude Code plugin per engineering domain.",
     "version": "3.0.0"
   },
   "plugins": [
@@ -884,7 +884,7 @@
     {
       "name": "algo-trading-quant-research-alt-data",
       "source": "./",
-      "description": "20 algorithmic-trading skills for quant research alt data: satellite imagery, card transactions, web-scraped sentiment, supply chains, search trends, job postings, patents, transcript NLP, vendor due diligence.",
+      "description": "21 algorithmic-trading skills for quant research alt data: satellite imagery, card transactions, web-scraped sentiment, supply chains, search trends, job postings, patents, transcript NLP, vendor due diligence.",
       "version": "3.0.0",
       "author": {
         "name": "HimanshuJ16",
@@ -913,6 +913,7 @@
         "./skills/backtesting-alt-data-strategies-with-realistic-availability-lag",
         "./skills/central-bank-communication-nlp-analysis",
         "./skills/credit-card-transaction-data-signal-construction",
+        "./skills/delayed-daily-attention-series",
         "./skills/earnings-call-transcript-nlp-signal-research",
         "./skills/esg-data-signal-research-and-vendor-comparison",
         "./skills/factor-research-multiple-testing-correction",
@@ -978,7 +979,7 @@
     {
       "name": "algo-trading-skills-all",
       "source": "./",
-      "description": "All 501 skills in one plugin. Loads every skill description into context on every session (tens of thousands of tokens); prefer the per-domain algo-trading-<domain> plugins unless you have the context budget.",
+      "description": "All 502 skills in one plugin. Loads every skill description into context on every session (tens of thousands of tokens); prefer the per-domain algo-trading-<domain> plugins unless you have the context budget.",
       "version": "3.0.0",
       "author": {
         "name": "HimanshuJ16",
